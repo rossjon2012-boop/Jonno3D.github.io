@@ -2,7 +2,7 @@
 
 const BEST_MASS_CM = 60;
 const BEST_PRESSURE_CM = 69;
-const GIMBAL_LIMIT = 5;        // degrees
+const GIMBAL_LIMIT = 9;        // degrees
 const SERVO_TOP_SPEED = 300;   // degrees per second
 const SERVO_DELAY = 0.03;      // seconds
 const THRUST_STRENGTH = 100;
