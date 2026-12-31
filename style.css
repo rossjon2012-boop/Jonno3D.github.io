@@ -1,0 +1,59 @@
+:root{
+  --bg:#eef3f8;
+  --ink:#14263d;
+  --line:#a9bbd0;
+  --a:#d92d5a;
+  --b:#1769c2;
+  color-scheme:light
+}
+@media (prefers-color-scheme:dark){
+  :root{
+  --bg:#0f1d30;
+  --ink:#e6eef8;
+  --line:#3d5573;
+  --a:#ff6b8f;
+  --b:#63adff;
+  color-scheme:dark}
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:17px/1.6 system-ui,sans-serif
+}
+main{
+  max-width:720px;
+  margin:auto;
+  padding:24px 16px
+}
+h1,h2{
+  font-family:Georgia,serif;
+  line-height:1.2
+}
+section{
+  margin-top:56px
+}
+canvas{
+  display:block;
+  width:100%;
+  border:1px solid var(--line);
+  margin:12px 0
+}
+label{
+  display:grid;
+  grid-template-columns:11em 1fr 4em;
+  gap:8px;
+  align-items:center
+}
+button{
+  font:inherit;
+  padding:4px 12px;
+  margin:8px 8px 0 0
+}
+.info{
+  border-left:3px solid var(--line);
+  padding-left:14px
+}
+output{
+  font-variant-numeric:tabular-nums
+}
